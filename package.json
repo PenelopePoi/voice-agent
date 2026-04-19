@@ -1,0 +1,32 @@
+{
+  "name": "voice-agent",
+  "version": "1.0.0",
+  "description": "LiveKit voice agent with Deepgram STT, Gemini LLM, and ElevenLabs TTS",
+  "type": "module",
+  "main": "dist/agent.js",
+  "scripts": {
+    "dev": "tsx watch src/agent.ts dev",
+    "start": "node dist/agent.js",
+    "build": "tsc",
+    "console": "tsx src/agent.ts console",
+    "list-devices": "tsx scripts/list-devices.ts"
+  },
+  "keywords": ["voice", "agent", "livekit", "deepgram", "elevenlabs", "gemini"],
+  "license": "MIT",
+  "dependencies": {
+    "@livekit/agents": "^1.0.0",
+    "@livekit/agents-plugin-deepgram": "^1.0.0",
+    "@livekit/agents-plugin-elevenlabs": "^1.0.0",
+    "@livekit/agents-plugin-google": "^1.0.0",
+    "@livekit/agents-plugin-silero": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "livekit-server-sdk": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
